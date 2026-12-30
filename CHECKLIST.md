@@ -4,14 +4,14 @@ Deadline: **Sep 3, 2026 @ 1:00pm PDT** · https://webmcp.devpost.com
 
 ## Ready
 
-- [x] Live: https://thegreataxios.github.io/faraday/
-- [x] Repo (MIT): https://github.com/TheGreatAxios/faraday
+- [x] Live: https://Sshaurya-ss.github.io/FastMRI/
+- [x] Repo (MIT): https://github.com/Sshaurya-ss/FastMRI
 - [x] Tools + journeys + HITL export (live smoke-tested)
 - [x] Local upload + multi-file replace (live `e2e-multifile` — epoch bump, lesion-scale finds)
 - [x] Bundled sample + README / WEBMCP / SUBMISSION
 - [x] Narrated demo: `demo/faraday-demo.mp4` (~30s)
-- [x] Streamable on Pages: https://thegreataxios.github.io/faraday/faraday-demo.mp4
-- [x] Release: https://github.com/TheGreatAxios/faraday/releases/tag/demo-v1
+- [x] Streamable on Pages: https://Sshaurya-ss.github.io/FastMRI/faraday-demo.mp4
+- [x] Release: https://github.com/Sshaurya-ss/FastMRI/releases/tag/demo-v1
 
 ## Remaining (optional Devpost click)
 

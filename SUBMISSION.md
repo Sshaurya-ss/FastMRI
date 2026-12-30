@@ -33,13 +33,13 @@ Hospitals cannot upload sensitive CT and MRI scans to cloud AI without violating
 
 | Field | Value |
 |-------|-------|
-| Live URL | https://thegreataxios.github.io/faraday/ |
-| Repo | https://github.com/TheGreatAxios/faraday |
-| Demo video | https://thegreataxios.github.io/faraday/faraday-demo.mp4 (~30s narrated). Devpost’s form requires a public YouTube URL — mirror this file when submitting. |
+| Live URL | https://Sshaurya-ss.github.io/FastMRI/ |
+| Repo | https://github.com/Sshaurya-ss/FastMRI |
+| Demo video | https://Sshaurya-ss.github.io/FastMRI/faraday-demo.mp4 (~30s narrated). Devpost’s form requires a public YouTube URL — mirror this file when submitting. |
 
 Local demo (~30s, narrated): `demo/faraday-demo.mp4`  
-Streamable (not a YouTube substitute — Devpost requires YouTube): https://thegreataxios.github.io/faraday/faraday-demo.mp4  
-Release mirror: https://github.com/TheGreatAxios/faraday/releases/tag/demo-v1  
+Streamable (not a YouTube substitute — Devpost requires YouTube): https://Sshaurya-ss.github.io/FastMRI/faraday-demo.mp4  
+Release mirror: https://github.com/Sshaurya-ss/FastMRI/releases/tag/demo-v1  
 Re-record: `bun run scripts/record-demo.ts` then remux with `demo/narration.aiff`.
 
 ## Suggested YouTube title / description
@@ -51,8 +51,8 @@ Re-record: `bun run scripts/record-demo.ts` then remux with `demo/narration.aiff
 Faraday is a WebMCP-powered reading room: AI agents measure CT/MRI volumes
 without voxels ever leaving the browser tab.
 
-Live: https://thegreataxios.github.io/faraday/
-Code: https://github.com/TheGreatAxios/faraday
+Live: https://Sshaurya-ss.github.io/FastMRI/
+Code: https://github.com/Sshaurya-ss/FastMRI
 
 Research/education only — not a medical device.
 Built for the OpenAI WebMCP Challenge.

@@ -12,7 +12,7 @@ fi
 open "$ROOT/demo"
 open "https://studio.youtube.com/channel/upload"
 open "https://webmcp.devpost.com/"
-open "https://thegreataxios.github.io/faraday/"
+open "https://Sshaurya-ss.github.io/FastMRI/"
 
 # Clipboard: YouTube description block (title is one line above it in SUBMISSION.md)
 {
@@ -22,8 +22,8 @@ open "https://thegreataxios.github.io/faraday/"
 Faraday is a WebMCP-powered reading room: AI agents measure CT/MRI volumes
 without voxels ever leaving the browser tab.
 
-Live: https://thegreataxios.github.io/faraday/
-Code: https://github.com/TheGreatAxios/faraday
+Live: https://Sshaurya-ss.github.io/FastMRI/
+Code: https://github.com/Sshaurya-ss/FastMRI
 
 Research/education only — not a medical device.
 Built for the OpenAI WebMCP Challenge.

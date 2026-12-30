@@ -2,6 +2,6 @@ User-agent: *
 Allow: /
 
 # LLM and Agent Context
-LLMs-Txt: https://thegreataxios.github.io/faraday/llms.txt
-Agent-Skill: https://thegreataxios.github.io/faraday/skill.md
-WebMCP: https://thegreataxios.github.io/faraday/
+LLMs-Txt: https://Sshaurya-ss.github.io/FastMRI/llms.txt
+Agent-Skill: https://Sshaurya-ss.github.io/FastMRI/skill.md
+WebMCP: https://Sshaurya-ss.github.io/FastMRI/

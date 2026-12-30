@@ -8,7 +8,7 @@ import { chromium } from "playwright";
 import { mkdir, readFile, rename } from "node:fs/promises";
 import { join } from "node:path";
 
-const BASE = process.env.FARADAY_URL ?? "https://thegreataxios.github.io/faraday/";
+const BASE = process.env.FARADAY_URL ?? "https://Sshaurya-ss.github.io/FastMRI/";
 const OUT_DIR = join(import.meta.dir, "..", "demo");
 const SAMPLE = join(import.meta.dir, "..", "public/samples/UPENN-GBM-00001_11_T1GD.nii.gz");
 

@@ -38,7 +38,7 @@ bun run record-demo
 #   -c:v libx264 -pix_fmt yuv420p -c:a aac -shortest demo/faraday-demo.mp4
 ```
 
-Narrated file: `demo/faraday-demo.mp4` (~30s). Also on the [demo-v1 release](https://github.com/TheGreatAxios/faraday/releases/tag/demo-v1). Upload to YouTube as **Public** for Devpost.
+Narrated file: `demo/faraday-demo.mp4` (~30s). Also on the [demo-v1 release](https://github.com/Sshaurya-ss/FastMRI/releases/tag/demo-v1). Upload to YouTube as **Public** for Devpost.
 
 ## Before upload
 

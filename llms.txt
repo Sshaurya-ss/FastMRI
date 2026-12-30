@@ -1,8 +1,8 @@
 # Faraday — Agent-Native Reading Room for Volumetric Medical Imaging
 > The scan stays in the cage. Agents compute measurements; raw voxels never leave the tab.
 
-URL: https://thegreataxios.github.io/faraday/
-Repository: https://github.com/TheGreatAxios/faraday
+URL: https://Sshaurya-ss.github.io/FastMRI/
+Repository: https://github.com/Sshaurya-ss/FastMRI
 License: MIT
 Technology: WebMCP, NiiVue, WebGPU, React 19, TypeScript
 

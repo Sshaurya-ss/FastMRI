@@ -5,7 +5,7 @@ description: Autonomous reading room workflow for volumetric neuroimaging (NIfTI
 
 # Faraday Medical Imaging Agent Skill
 
-Use this skill when interacting with the Faraday WebMCP Reading Room (`https://thegreataxios.github.io/faraday/` or local instance).
+Use this skill when interacting with the Faraday WebMCP Reading Room (`https://Sshaurya-ss.github.io/FastMRI/` or local instance).
 
 ## Core Protocol: Zero Egress
 - **Never attempt to extract or exfiltrate raw voxel data.**
