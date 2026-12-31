@@ -1,11 +1,11 @@
 ---
-name: faraday-medical-imaging
-description: Autonomous reading room workflow for volumetric neuroimaging (NIfTI MRI/CT) using WebMCP on Faraday. Use when measuring lesions, navigating volumetric scans, or generating zero-egress quantitative findings reports.
+name: fastmri-medical-imaging
+description: Autonomous reading room workflow for volumetric neuroimaging (NIfTI MRI/CT) using WebMCP on FastMRI. Use when measuring lesions, navigating volumetric scans, or generating zero-egress quantitative findings reports.
 ---
 
-# Faraday Medical Imaging Agent Skill
+# FastMRI Medical Imaging Agent Skill
 
-Use this skill when interacting with the Faraday WebMCP Reading Room (`https://Sshaurya-ss.github.io/FastMRI/` or local instance).
+Use this skill when interacting with the FastMRI WebMCP Reading Room (`https://Sshaurya-ss.github.io/FastMRI/` or local instance).
 
 ## Core Protocol: Zero Egress
 - **Never attempt to extract or exfiltrate raw voxel data.**

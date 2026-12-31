@@ -1,13 +1,11 @@
-# Faraday
+# FastMRI
 
 **An agent-native reading room for volumetric medical imaging.**  
 The scan stays in the cage — the agent gets measurements, never voxels.
 
 > Research and education only. Not a medical device and not for diagnostic use.
 
-Built for the [OpenAI WebMCP Challenge](https://webmcp.devpost.com).
-
-**Live:** https://Sshaurya-ss.github.io/FastMRI/ · **Repo:** https://github.com/Sshaurya-ss/FastMRI · **Demo video asset:** https://github.com/Sshaurya-ss/FastMRI/releases/tag/demo-v1
+**Live:** https://Sshaurya-ss.github.io/FastMRI/ · **Repo:** https://github.com/Sshaurya-ss/FastMRI
 
 ## Why WebMCP
 
@@ -49,7 +47,7 @@ Click **Load demo CT/MR** (bundled UPENN-GBM T1-Gd, CC BY 4.0) or open your own 
 - ChatGPT desktop in-app browser (WebMCP on by default), or
 - Chrome 149+ with `chrome://flags/#enable-webmcp-testing` enabled
 
-Faraday installs `@thegreataxios/webmcp-core` and `@thegreataxios/webmcp-react` directly from npm (W3C WebMCP Nov 2026 spec).
+FastMRI installs `@thegreataxios/webmcp-core` and `@thegreataxios/webmcp-react` directly from npm (W3C WebMCP Nov 2026 spec).
 
 ## Sample data
 

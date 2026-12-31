@@ -1,4 +1,4 @@
-# Faraday — Agent-Native Reading Room for Volumetric Medical Imaging
+# FastMRI — Agent-Native Reading Room for Volumetric Medical Imaging
 > The scan stays in the cage. Agents compute measurements; raw voxels never leave the tab.
 
 URL: https://Sshaurya-ss.github.io/FastMRI/
@@ -7,10 +7,10 @@ License: MIT
 Technology: WebMCP, NiiVue, WebGPU, React 19, TypeScript
 
 ## Overview
-Faraday is a zero-egress clinical neuroimaging reading room designed for autonomous AI agents and clinicians. It enables AI agents to orient inside volumetric scans (NIfTI format `.nii`, `.nii.gz`), calculate 3D connected components and morphological metrics, drive viewport navigation, and generate findings reports without transmitting sensitive patient voxel data over the network.
+FastMRI is a zero-egress clinical neuroimaging reading room designed for autonomous AI agents and clinicians. It enables AI agents to orient inside volumetric scans (NIfTI format `.nii`, `.nii.gz`), calculate 3D connected components and morphological metrics, drive viewport navigation, and generate findings reports without transmitting sensitive patient voxel data over the network.
 
 ## WebMCP Architecture
-Faraday exposes 5 standard WebMCP tools via `navigator.modelContext` / `navigator.modelContextTesting`:
+FastMRI exposes 5 standard WebMCP tools via `navigator.modelContext` / `navigator.modelContextTesting`:
 
 1. `describe_study`
    - Description: Report volume dimensions, voxel spacing (mm), intensity range, suggested bright-region threshold window, and current viewport layout.

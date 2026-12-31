@@ -57,7 +57,7 @@ function describeRegion(region: Region, snapshot: VolumeSnapshot) {
   };
 }
 
-export function FaradayTools({ controller }: { controller: ReadingRoomController }) {
+export function FastMRITools({ controller }: { controller: ReadingRoomController }) {
   const requireVolume = (): VolumeSnapshot | string => {
     if (controller.isLoading()) {
       return "A volume is loading. Wait for decode to finish, then call describe_study.";

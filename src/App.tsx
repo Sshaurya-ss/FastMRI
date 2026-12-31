@@ -7,7 +7,7 @@ import {
 import { useCallback, useEffect, useRef, useState, type ChangeEvent, type DragEvent } from "react";
 import type { Region } from "./regions";
 import { StudyGate, createExclusiveQueue } from "./session";
-import { FaradayTools, type ReadingRoomController, type ViewName } from "./tools";
+import { FastMRITools, type ReadingRoomController, type ViewName } from "./tools";
 import { readVolume, type NiiVueLike, type VolumeSnapshot } from "./viewer";
 
 type RenderBackend = "webgpu" | "webgl2" | "unknown";
@@ -428,7 +428,7 @@ function ReadingRoom() {
 
       <header className="topbar">
         <div className="brand">
-          <span className="brand-name">Faraday</span>
+          <span className="brand-name">FastMRI</span>
           <span className="brand-divider">/</span>
           <span className="brand-sub">Reading Room</span>
         </div>
@@ -814,7 +814,7 @@ function ReadingRoom() {
 
         <div className="sb-agent-pill" title="Autonomous AI agents can directly invoke WebMCP tools on this page">
           <span className="sb-agent-dot" aria-hidden="true" />
-          <span>Faraday supports agents natively with WebMCP</span>
+          <span>FastMRI supports agents natively with WebMCP</span>
         </div>
 
         <div className="topbar-spacer" />
@@ -830,7 +830,7 @@ function ReadingRoom() {
         </div>
       </footer>
 
-      <FaradayTools controller={controller} />
+      <FastMRITools controller={controller} />
       <ConfirmDialog studyEpoch={studyEpoch} />
     </div>
   );
@@ -949,7 +949,7 @@ function IconExpand() {
 
 export function App() {
   return (
-    <WebMCPProvider name="faraday" version="0.1.0">
+    <WebMCPProvider name="fastmri" version="0.1.0">
       <ExperimentalWebMCPConfirmProvider>
         <ReadingRoom />
       </ExperimentalWebMCPConfirmProvider>
